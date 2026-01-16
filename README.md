@@ -15,19 +15,6 @@ I enjoy working on problems involving **imbalanced data, NLP, information retrie
 
 ---
 
-## 🔬 Research & Publications
-
-- **Credit Card Fraud Detection with Behavioral Augmentation and Interpretable Models**  
-  *Co-author | Published in Official Journal*  
-  - Achieved **99.95% accuracy** and **0.957 AUC** using SMOTE and cost-sensitive learning  
-  - Built high-velocity behavioral features for near real-time fraud detection  
-  - Used **SHAP** for model interpretability and transparency  
-
-📄 [Publication Link](https://ijsrst.com/home/issue/view/article.php?id=IJSRST25121746)  
-💻 [Project Repository](https://github.com/Shashwat-Ovhal/credit-card-fraud-detection-behavioral-augmentation)
-
----
-
 ## 🛠️ Technical Skills
 
 **Programming Languages**  
